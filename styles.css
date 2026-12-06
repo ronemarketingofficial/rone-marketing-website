@@ -20,8 +20,8 @@
 
 /* Company logo size and alignment */
 .brand-logo {
-    width: 190px;
-    height: 55px;
+    width: 240px;
+    height: 70px;
     object-fit: contain;
     display: block;
 }
