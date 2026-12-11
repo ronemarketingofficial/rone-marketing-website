@@ -25,7 +25,33 @@ document.querySelectorAll(".filter").forEach(button => {
   });
 });
 
+
 document.getElementById("enquiry-form").addEventListener("submit", event => {
+  event.preventDefault();
+
+  const data = new FormData(event.currentTarget);
+
+  const name = data.get("name");
+  const phone = data.get("phone");
+  const interest = data.get("interest");
+  const message = data.get("message") || "Not provided";
+
+  const whatsappMessage =
+    `New Website Enquiry - R - ONE MARKETING\n\n` +
+    `Name: ${name}\n` +
+    `Phone: ${phone}\n` +
+    `Product: ${interest}\n` +
+    `Message: ${message}`;
+
+  const whatsappURL =
+    `https://wa.me/918328816277?text=${encodeURIComponent(whatsappMessage)}`;
+
+  document.getElementById("form-status").textContent =
+    "Opening WhatsApp with your enquiry details...";
+
+  window.open(whatsappURL, "_blank");
+});
+
   event.preventDefault();
   const data = new FormData(event.currentTarget);
   const subject = encodeURIComponent(`Website enquiry: ${data.get("interest")}`);
