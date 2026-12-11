@@ -26,10 +26,12 @@ document.querySelectorAll(".filter").forEach(button => {
 });
 
 
+
 document.getElementById("enquiry-form").addEventListener("submit", event => {
   event.preventDefault();
 
-  const data = new FormData(event.currentTarget);
+  const form = event.currentTarget;
+  const data = new FormData(form);
 
   const name = data.get("name");
   const phone = data.get("phone");
@@ -47,22 +49,7 @@ document.getElementById("enquiry-form").addEventListener("submit", event => {
     `https://wa.me/918328816277?text=${encodeURIComponent(whatsappMessage)}`;
 
   document.getElementById("form-status").textContent =
-    "Opening WhatsApp with your enquiry details...";
+    "Opening WhatsApp...";
 
-  window.open(whatsappURL, "_blank");
-});
-
-  event.preventDefault();
-  const data = new FormData(event.currentTarget);
-  const subject = encodeURIComponent(`Website enquiry: ${data.get("interest")}`);
-  const body = encodeURIComponent(
-    `Name: ${data.get("name")}\nPhone: ${data.get("phone")}\nEnquiry: ${data.get("interest")}\nMessage: ${data.get("message") || "Not provided"}`
-  );
-  const status = document.getElementById("form-status");
-  if (BUSINESS_EMAIL === "YOUR-EMAIL@example.com") {
-    status.textContent = "Setup needed: add your official email address in script.js before using this enquiry form.";
-    return;
-  }
-  status.textContent = "Opening your email app with the enquiry details…";
-  window.location.href = `mailto:${BUSINESS_EMAIL}?subject=${subject}&body=${body}`;
+  window.location.href = whatsappURL;
 });
