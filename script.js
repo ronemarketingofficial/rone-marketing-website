@@ -30,10 +30,13 @@ document.querySelectorAll(".filter").forEach(button => {
 
 
 
-document.getElementById("enquiry-form").addEventListener("submit", event => {
-  event.preventDefault();
 
-  const form = event.currentTarget;
+// WhatsApp Enquiry Button
+document.getElementById("whatsapp-submit").addEventListener("click", () => {
+  const form = document.getElementById("enquiry-form");
+
+  if (!form.reportValidity()) return;
+
   const data = new FormData(form);
 
   const name = data.get("name");
@@ -54,5 +57,44 @@ document.getElementById("enquiry-form").addEventListener("submit", event => {
   document.getElementById("form-status").textContent =
     "Opening WhatsApp...";
 
-  window.location.href = whatsappURL;
+  window.open(whatsappURL, "_blank");
+});
+
+
+// Email Enquiry Button
+document.getElementById("email-submit").addEventListener("click", async () => {
+  const form = document.getElementById("enquiry-form");
+
+  if (!form.reportValidity()) return;
+
+  const data = new FormData(form);
+
+  const templateParams = {
+    name: data.get("name"),
+    phone: data.get("phone"),
+    interest: data.get("interest"),
+    message: data.get("message") || "Not provided"
+  };
+
+  const status = document.getElementById("form-status");
+  const emailButton = document.getElementById("email-submit");
+
+  status.textContent = "Sending your enquiry...";
+  emailButton.disabled = true;
+
+  try {
+    await emailjs.send(
+      "service_a46j53b",
+      "template_c9glswn",
+      templateParams
+    );
+
+    status.textContent = "Enquiry sent successfully! Thank you.";
+    form.reset();
+  } catch (error) {
+    console.error("EmailJS error:", error);
+    status.textContent = "Email could not be sent. Please try again.";
+  } finally {
+    emailButton.disabled = false;
+  }
 });
