@@ -1,6 +1,9 @@
 // IMPORTANT: Set this to your official business email before publishing.
 const BUSINESS_EMAIL = "YOUR-EMAIL@example.com";
-
+const EMAILJS_PUBLIC_KEY = "7QnOUaA_Qe1T2anBl";
+emailjs.init({
+  publicKey: EMAILJS_PUBLIC_KEY
+});
 document.getElementById("year").textContent = new Date().getFullYear();
 
 const menuToggle = document.querySelector(".menu-toggle");
