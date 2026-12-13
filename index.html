@@ -106,7 +106,13 @@
           <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="Enter your phone number" required>
           <label for="interest">Product / enquiry type</label><select id="interest" name="interest"><option>General enquiry</option><option>Mixer grinders</option><option>Induction cooktops</option><option>Fans & cooling</option><option>Immersion rods</option><option>Washing machines</option><option>Refrigerators</option><option>Bulk / dealer enquiry</option></select>
           <label for="message">Your message</label><textarea id="message" name="message" rows="3" placeholder="Tell us what you are looking for"></textarea>
-          <button class="button button-light" type="submit">Prepare enquiry <span>↗</span></button>
+         <button class="button button-light" type="button" id="whatsapp-submit">
+  Send via WhatsApp <span>↗</span>
+</button>
+
+<button class="button button-light" type="button" id="email-submit">
+  Send via Email <span>✉</span>
+</button>
           <p class="form-note">This opens your email app with the enquiry details. Add your official email in script.js before publishing.</p>
           <p class="form-status" id="form-status" aria-live="polite"></p>
         </form>
