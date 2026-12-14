@@ -25,5 +25,19 @@
     object-fit: contain;
     display: block;
 }
+/* Fix Mixer Grinder homepage image */
+.product-visual.visual-mixer {
+  height: 260px;
+  overflow: hidden;
+}
 
+.mixer-home-image {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain !important;
+  padding: 20px;
+  display: block;
+  box-sizing: border-box;
+}
 
