@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R-ONE Mixer Grinder Catalogue</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .mixer-page {
+      max-width: 1100px;
+      margin: auto;
+      padding: 55px 24px 80px;
+    }
+    .mixer-back {
+      display: inline-block;
+      margin-bottom: 35px;
+      color: #172331;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .mixer-product {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 55px;
+      align-items: center;
+      background: #fff;
+      padding: 30px;
+      border: 1px solid #e5e9e7;
+      border-radius: 12px;
+    }
+    .mixer-product img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+    .mixer-details .kicker {
+      color: #e31e24;
+      font-size: 12px;
+      letter-spacing: 2px;
+      font-weight: 700;
+    }
+    .mixer-details h1 {
+      color: #172331;
+      font-size: 38px;
+      margin: 18px 0;
+    }
+    .mixer-details p {
+      color: #66717c;
+      line-height: 1.8;
+    }
+    .mixer-details .jar-label {
+      display: inline-block;
+      margin: 15px 0 25px;
+      padding: 10px 16px;
+      background: #f1f3ef;
+      border-radius: 5px;
+      color: #172331;
+      font-weight: 600;
+    }
+    .mixer-enquire {
+      display: inline-block;
+      padding: 14px 24px;
+      background: #e31e24;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    @media(max-width:700px) {
+      .mixer-product {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 18px;
+      }
+      .mixer-details h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="rone-logo-transparent.png"
+           alt="R - ONE MARKETING"
+           class="brand-logo">
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#catalogue">Catalogue</a>
+      <a href="index.html#contact" class="nav-cta">Enquire now</a>
+    </nav>
+  </header>
+
+  <main class="mixer-page">
+
+    <a class="mixer-back" href="index.html#catalogue">
+      ← Back to Product Categories
+    </a>
+
+    <div class="section-kicker">R-ONE / KITCHEN APPLIANCES</div>
+
+    <div class="mixer-product">
+
+      <div>
+        <img
+          src="images/mixer-grinder-3-jar.png"
+          alt="R-ONE Mixer Grinder with three jars">
+      </div>
+
+      <div class="mixer-details">
+        <div class="kicker">R-ONE PRODUCT COLLECTION</div>
+
+        <h1>Mixer Grinder</h1>
+
+        <p>
+          Explore the R-ONE Mixer Grinder, designed for everyday
+          kitchen preparation.
+        </p>
+
+        <div class="jar-label">
+          3 Stainless Steel Jars
+        </div>
+
+        <p>
+          Contact our team for product details, pricing and availability.
+        </p>
+
+        <a class="mixer-enquire"
+           href="index.html#contact">
+          Enquire about this product →
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>R - ONE MARKETING</p>
+    <p>Appliances · Trading · Distribution</p>
+  </footer>
+
+</body>
+</html>
