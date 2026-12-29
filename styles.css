@@ -55,6 +55,6 @@
   object-position: center;
 }
 .hero-art::before {
-  content: none;
-  display: none;
+  display: none !important;
+  content: none !important;
 }
