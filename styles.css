@@ -58,3 +58,6 @@
   display: none !important;
   content: none !important;
 }
+.hero h1 {
+  font-size: clamp(36px, 4.5vw, 56px);
+}
