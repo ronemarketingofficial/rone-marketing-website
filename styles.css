@@ -54,3 +54,7 @@
   object-fit: contain;
   object-position: center;
 }
+.hero-art::before {
+  content: none;
+  display: none;
+}
